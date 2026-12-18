@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 40 100% 98%;
+    --card: 0 0% 4%;
+    --card-foreground: 40 100% 98%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 40 100% 98%;
+    --primary: 17 83% 54%;
+    --primary-foreground: 40 100% 98%;
+    --secondary: 174 58% 37%;
+    --secondary-foreground: 40 100% 98%;
+    --muted: 30 6% 23%;
+    --muted-foreground: 40 100% 98%;
+    --accent: 50 100% 50%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 16 100% 50%;
+    --destructive-foreground: 40 100% 98%;
+    --border: 40 100% 98% / 0.1;
+    --input: 40 100% 98% / 0.1;
+    --ring: 17 83% 54%;
+    --radius: 0.5rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Nunito Sans', sans-serif;
+    background:
+      radial-gradient(circle at top, rgba(231, 196, 122, 0.16), transparent 24%),
+      radial-gradient(circle at bottom right, rgba(122, 154, 110, 0.16), transparent 28%),
+      linear-gradient(180deg, #120d0a 0%, #1a140f 100%);
+    color: #F9F3EA;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background 0.35s ease, color 0.35s ease;
+    position: relative;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px),
+      radial-gradient(circle at 10% 15%, rgba(231, 196, 122, 0.10), transparent 18%),
+      radial-gradient(circle at 70% 25%, rgba(122, 154, 110, 0.10), transparent 20%),
+      repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.012),
+        rgba(255,255,255,0.012) 2px,
+        transparent 2px,
+        transparent 10px
+      );
+    background-size: 26px 26px, 26px 26px, 100% 100%, 100% 100%, 100% 100%;
+    opacity: 0.7;
+    mix-blend-mode: screen;
+  }
+
+  body[data-theme='light'] {
+    background:
+      radial-gradient(circle at top, rgba(231, 196, 122, 0.12), transparent 20%),
+      radial-gradient(circle at bottom right, rgba(122, 154, 110, 0.12), transparent 28%),
+      linear-gradient(180deg, #f9f3ea 0%, #f0e7dc 100%);
+    color: #1d1713;
+  }
+
+  body[data-theme='dark'] {
+    background:
+      radial-gradient(circle at top left, rgba(231, 196, 122, 0.12), transparent 28%),
+      radial-gradient(circle at bottom right, rgba(122, 154, 110, 0.12), transparent 30%),
+      linear-gradient(180deg, #120d0a 0%, #1b130f 100%);
+    color: #f7f0e8;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.05em;
+    text-shadow: 0 6px 24px rgba(231, 196, 122, 0.12);
+  }
+
+  a, button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .liquid-glass-btn {
+    position: relative;
+    padding: 16px 36px;
+    border-radius: 9999px;
+    background: linear-gradient(135deg, rgba(231, 196, 122, 0.42), rgba(195, 120, 71, 0.32));
+    border: 1px solid rgba(255, 234, 188, 0.28);
+    backdrop-filter: blur(8px) saturate(140%);
+    -webkit-backdrop-filter: blur(8px) saturate(140%);
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 18px 40px rgba(116, 68, 31, 0.34), inset 0 1px 0 rgba(255,255,255,0.28);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #fffaf0;
+    font-family: 'Cinzel', serif;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+  }
+
+  .liquid-glass-btn:hover {
+    transform: translateY(-1px) scale(1.01);
+    box-shadow: 0 24px 44px rgba(116, 68, 31, 0.42), inset 0 1px 0 rgba(255,255,255,0.32);
+    border-color: rgba(255, 236, 204, 0.34);
+  }
+
+  .liquid-glass-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1.2px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.1) 22%, rgba(255,255,255,0) 45%, rgba(255,255,255,0.2) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  .liquid-glass-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      radial-gradient(
+        120% 120% at var(--mx, 50%) var(--my, 30%),
+        rgba(255, 255, 255, 0.18) 0%,
+        rgba(255, 255, 255, 0.05) 28%,
+        transparent 62%
+      ),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+    mix-blend-mode: screen;
+    pointer-events: none;
+  }
+
+  .liquid-glass-btn .content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .carousel-wrapper {
+    width: 100%;
+    max-width: 100%;
+    height: 40vh;
+    overflow: hidden;
+    position: relative;
+    background: #0A0A0A;
+  }
+
+  .carousel-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2vh;
+  }
+
+  .carousel-row {
+    display: flex;
+    width: 200%;
+  }
+
+  .carousel-row.row-1 {
+    animation: scroll-left 30s linear infinite;
+  }
+
+  .carousel-row.row-2 {
+    animation: scroll-right 35s linear infinite;
+  }
+
+  .carousel-row img {
+    width: 20%;
+    height: 18vh;
+    object-fit: cover;
+    filter: grayscale(60%) contrast(1.1);
+    transition: filter 0.5s ease;
+  }
+
+  .carousel-row img:hover {
+    filter: grayscale(0%) contrast(1);
+  }
+
+  @keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  @keyframes scroll-right {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "shopName": "Bhagya Laxmi Bastralaya",
+  "tagline": "A collection for every occasion",
+  "description": "Explore the Bhagya Laxmi Bastralaya collection. Product details and availability are provided with each listing.",
+  "locationTag": "",
+  "currency": "NPR",
+  "phone": "",
+  "whatsapp": "",
+  "whatsappMessage": "",
+  "email": "",
+  "address": "",
+  "hours": "",
+  "mapEmbedUrl": "",
+  "colors": {
+    "primary": "#E7C47A",
+    "secondary": "#C77B46",
+    "accent": "#7A9A6E",
+    "dark": "#120D0A",
+    "light": "#F7F0E7",
+    "textDark": "#F5E7D0",
+    "cta": "#D38A4B"
+  },
+  "navLinks": [
+    {
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "label": "Collection",
+      "href": "#menu"
+    },
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "menuTitle": "THE COLLECTION",
+  "menuSubtitle": "Browse the current Bhagya Laxmi Bastralaya collection.",
+  "menuCategories": {},
+  "featuredItem": null,
+  "aboutTitle": "ABOUT BHAGYA LAXMI",
+  "aboutParagraphs": [
+    "Bhagya Laxmi Bastralaya brings clothing and fabric shopping together in one place.",
+    "Browse the current collection for available items, product details, and prices."
+  ],
+  "features": [
+    {
+      "icon": "ShoppingBag",
+      "title": "Clothing & fabrics",
+      "description": "Explore the available collection"
+    }
+  ],
+  "testimonialsTitle": "CUSTOMER STORIES",
+  "testimonials": [],
+  "carouselImages": [],
+  "footerNote": "",
+  "seo": {
+    "title": "Bhagya Laxmi Bastralaya | Clothing & Fabrics",
+    "description": "Explore the Bhagya Laxmi Bastralaya clothing and fabric collection.",
+    "keywords": "Bhagya Laxmi Bastralaya, clothing, fabrics",
+    "ogTitle": "Bhagya Laxmi Bastralaya",
+    "ogDescription": "Explore the Bhagya Laxmi Bastralaya collection."
+  },
+  "heroImage": null,
+  "aboutImage": null,
+  "featuredImage": null,
+  "tharuLehenga": {
+    "enabled": false,
+    "videoUrl": null,
+    "musicUrl": null,
+    "posterUrl": null,
+    "heightVh": 250
+  }
+}

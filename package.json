@@ -1,0 +1,16 @@
+{
+  "name": "bhagya-laxmi-bastralaya",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "dev": "npx -y concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\""
+  },
+  "dependencies": {
+    "helmet": "^8.3.0"
+  }
+}
